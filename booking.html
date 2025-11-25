@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snazzy Paws Grooming</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  
+  <body>
+    <header>
+        <a href="index.html" style="float: left;">Snazzy Paws Grooming</a>
+        <nav>
+          <a href="services.html">Services</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="booking.html">Booking</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <h1>Booking</h1>
+    <div class="flexbox">
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" name="name" id="name" required maxlength="50">
+        <br>
+        <label for="email">Email Address:</label>
+        <input type="email" name="email" id="email" required maxlength="50">
+        <br>
+        <label for="dogname">Dogs Name:</label>
+        <input type="text" name="dogname" id="dogname" required maxlength="50">
+        <br>
+        <label for="breed">Breed:</label>
+        <input type="text" name="breed" id="breed" required maxlength="50">
+        <br>
+        <label for="age">Dogs Age:</label>
+        <input type="number" name="age" id="age" required min="0" max="100">
+        <br>
+        <label for="breed">Service (optional):</label>
+
+        <select name="service" id="service">
+          <option value="bathandbursh">Bath and brush</option>
+          <option value="haircut">Haircut</option>
+          <option value="nailtrim">Nail trim</option>
+          <option value="earcleaning">Ear cleaning</option>
+          <option value="teethbrushing">Teeth brushing</option>
+          <option value="fleaandtick">Flea and tick</option>
+          <option value="spapackage">Spa package</option>
+          <option value="specialbreedcut">Special breed cut</option>
+          <option value="puppypackage">Puppy Package</option>
+          <option value="seniordogpackage">Senior dog package</option>
+          <option value="fullgroomingpackage">Full grooming package</option>
+        </select>
+
+        <br>
+        <label for="deshedding">De-Shedding</label>
+        <input type="checkbox" for="deshedding" value="deshedding">
+        <br>
+        <label for="express">Express serivce</label>
+        <input type="checkbox" for="express" value="express">
+        <br>
+        <label for="medicated">Medicated Bath</label>
+        <input type="checkbox" for="medicated" value="medicated">
+        <br>
+        <input type="submit" class="button" value="Submit">
+      </form>
+    </div>
+
+    <footer>
+        <p>Snazzy Paws Grooming Salon</p>
+        <i>Opening hours: 9am - 5pm Monday to Saturday</i>
+    <footer>
+  </body>
+</html>
